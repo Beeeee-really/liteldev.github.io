@@ -92,6 +92,7 @@ haojie06/LeviSafeZone
 heyhey123-git/plenty-healing
 honeymirror/RenderDragonShaderLoader
 HuHoBot/BDSAdapter
+HuHoBot/PenguinBDSClient
 IceBlcokMC/DebugShape
 IceBlcokMC/PLand
 IceBlcokMC/PLand-LegacyRemoteCallApi
